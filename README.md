@@ -1,5 +1,7 @@
 this project is about connecting openai gpt 3.5 turbo api to a laravel blog generator. you type a title, it goes to openai, and you get a blog post back.
 
+I will submit the video as it is because i lost 2 hours trying to push the repo to github because of the file size even with lfs it wasnt working somehow so im just going to upload it directly
+
 learning goals
 
  you learn to connect laravel to an outside api safely, build a service class so the controller is clean, write good prompts, and show the ai text in a blade form.
